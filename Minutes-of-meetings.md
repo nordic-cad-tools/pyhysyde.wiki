@@ -1,8 +1,8 @@
-## 2019 - June 14
+# 2019 - June 14
 
 Present: thosou & denlar
 
-# Hashtags (topics)
+## Hashtags (topics)
 * Sw cap toolbox
 * State space
 * Automated state space generation
@@ -19,7 +19,7 @@ Present: thosou & denlar
 * Switched cap sizing for multi-topology
 * Gate driver
 
-# Converter use cases
+## Converter use cases
 * Step-up converter for energy harvester
     * Low input voltage
     * High step-up ratio
@@ -53,13 +53,13 @@ Present: thosou & denlar
     * Electrolytic capacitors
     * Single-topology
 
-# Targeted system
+## Targeted system
 * Switch-cap
 * DC-DC
 * PLL/DLL
 * Delta-sigma
 
-# Circuit design
+## Circuit design
 * Verilog-A/AMS model
 * Pspice
 * LTspice
